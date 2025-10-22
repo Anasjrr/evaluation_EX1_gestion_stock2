@@ -1,6 +1,5 @@
-﻿# evaluation_EX1_gestion_stock
+﻿# eX1_gestion_stock
 
 
-
-https://github.com/user-attachments/assets/52c38a52-e5de-46c5-9db1-1036cb13cad8
+<img width="1917" height="1030" alt="image" src="https://github.com/user-attachments/assets/df6e8918-4bf1-407b-928f-ec9124f48f43" />
 
